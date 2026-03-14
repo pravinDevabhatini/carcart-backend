@@ -17,7 +17,7 @@ connectDB();
 app.use(cors({
   origin: [
     'https://investor.loanmarthyd.com',
-    'https://your-render-app.onrender.com'
+    'https://carcart-backend.onrender.com'
   ],
   methods: ['GET','POST','PUT','PATCH','DELETE'],
   allowedHeaders: ['Content-Type','Authorization']
